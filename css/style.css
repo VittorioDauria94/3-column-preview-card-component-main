@@ -116,3 +116,9 @@ main {
     margin-top: 20px;
     color: inherit;
 }
+
+.button:hover {
+    cursor: pointer;
+    background-color: inherit;
+    color: var(--transparent-white);
+}
