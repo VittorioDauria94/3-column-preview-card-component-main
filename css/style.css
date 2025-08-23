@@ -109,7 +109,7 @@ main {
 
 .button {
     display: inline-block;
-    padding: 10px 15px;
+    padding: 10px 25px;
     background-color: var(--transparent-white);
     border: 2px solid var(--transparent-white);
     border-radius: 20px;
@@ -121,4 +121,28 @@ main {
     cursor: pointer;
     background-color: inherit;
     color: var(--transparent-white);
+}
+
+@media (min-width: 1024px) {
+    main {
+        min-height: 100vh;
+    }
+
+    .cards-container {
+        flex-direction: row;
+        max-width: 900px;
+    }
+
+    .sedans-card {
+        border-radius: 10px 0 0 10px;
+    }
+
+    .luxury-card {
+        border-radius: 0 10px 10px 0;
+    }
+
+    .button {
+        margin-top: 100px
+    }
+
 }
